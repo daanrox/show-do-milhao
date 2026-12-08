@@ -13,7 +13,7 @@ Aplicação 100% funcional, caso tenha interesse em adquirir outros modelos, ent
 
 # Doação
 
-Para fazer uma doação em agradecimento pelo projeto! Acesse: [https://roxcheckout.shop](https://roxcheckout.shop)
+Para fazer uma doação em agradecimento pelo projeto! Acesse: [https://daanrox.com/donate](https://daanrox.com/donate)
 
 
 ![Show do Milhão](front_example.jpg)
